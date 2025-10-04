@@ -1,0 +1,39 @@
+{
+  "name": "skydrive-server",
+  "version": "1.0.0",
+  "description": "SkyDrive is a secure, multi-user cloud file management system built on AWS S3.",
+  "keywords": [
+    "s3",
+    "file-manager",
+    "files"
+  ],
+  "homepage": "https://github.com/ydv-ankit/skydrive-server#readme",
+  "bugs": {
+    "url": "https://github.com/ydv-ankit/skydrive-server/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/ydv-ankit/skydrive-server.git"
+  },
+  "license": "ISC",
+  "author": "Ankit Ydv",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "nodemon --watch src --exec ts-node src/index.ts",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "**/*": "prettier --write --ignore-unknown"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.6.2",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.3",
+    "nodemon": "^3.1.10",
+    "prettier": "3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
